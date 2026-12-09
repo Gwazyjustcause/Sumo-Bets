@@ -9799,7 +9799,7 @@
       "wikipedia": null,
       "profile": "https://www.sumo.or.jp/EnSumoDataRikishi/profile/3983/",
       "profileVerified": true,
-      "profileUpdatedAt": "2026-12-02T02:46:20.601Z",
+      "profileUpdatedAt": "2026-12-09T11:33:18.913Z",
       "height": "181.0cm",
       "weight": "154.0kg",
       "technique": "tsuki, oshi",
@@ -10070,7 +10070,7 @@
       "wikipedia": null,
       "profile": "https://www.sumo.or.jp/EnSumoDataRikishi/profile/2629/",
       "profileVerified": true,
-      "profileUpdatedAt": "2026-12-02T02:46:20.601Z",
+      "profileUpdatedAt": "2026-12-09T11:33:18.913Z",
       "height": "189.0cm",
       "weight": "178.0kg",
       "technique": "oshi",
@@ -10341,7 +10341,7 @@
       "wikipedia": null,
       "profile": "https://www.sumo.or.jp/EnSumoDataRikishi/profile/3939/",
       "profileVerified": true,
-      "profileUpdatedAt": "2026-12-02T02:46:20.601Z",
+      "profileUpdatedAt": "2026-12-09T11:33:18.913Z",
       "height": "191.0cm",
       "weight": "159.0kg",
       "technique": "tsuppari, migi-yotsu, yori, uwatenage",
@@ -10612,7 +10612,7 @@
       "wikipedia": null,
       "profile": "https://www.sumo.or.jp/EnSumoDataRikishi/profile/4267/",
       "profileVerified": true,
-      "profileUpdatedAt": "2026-12-02T02:46:20.601Z",
+      "profileUpdatedAt": "2026-12-09T11:33:18.913Z",
       "height": "172.0cm",
       "weight": "123.0kg",
       "technique": "oshi",
@@ -10883,7 +10883,7 @@
       "wikipedia": null,
       "profile": "https://www.sumo.or.jp/EnSumoDataRikishi/profile/4232/",
       "profileVerified": true,
-      "profileUpdatedAt": "2026-12-02T02:46:20.601Z",
+      "profileUpdatedAt": "2026-12-09T11:33:18.913Z",
       "height": "183.0cm",
       "weight": "165.0kg",
       "technique": "oshi, hidari-yotsu, yori",
@@ -11154,7 +11154,7 @@
       "wikipedia": null,
       "profile": "https://www.sumo.or.jp/EnSumoDataRikishi/profile/4116/",
       "profileVerified": true,
-      "profileUpdatedAt": "2026-12-02T02:46:20.601Z",
+      "profileUpdatedAt": "2026-12-09T11:33:18.913Z",
       "height": "191.0cm",
       "weight": "171.0kg",
       "technique": "oshi, migi-yotsu, yori",
@@ -11407,6 +11407,6 @@
       "badge": null
     }
   ],
-  "generatedAt": "2026-12-03T07:34:17.384Z",
-  "dataSignature": "09c67637849e3041b258e7816cc737135fa5dd23e4d6218286b9626378227cc9"
+  "generatedAt": "2026-12-09T11:33:19.889Z",
+  "dataSignature": "5efd464dd07e5d5696ecc63c8038622457808744d195d1419d21bdfb0e7c0595"
 }
