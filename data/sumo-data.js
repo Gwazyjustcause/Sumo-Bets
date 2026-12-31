@@ -2,7 +2,7 @@
 window.SUMO_DATA = {
   "meta": {
     "bashoId": "639",
-    "dataSignature": "7aab25a9c93d24704b694fd3b443727cc60f9e16ba10fed6ac09d2d3e1d2a3d7",
+    "dataSignature": "8a26d7b37860697ce64cf98c8480aad4ae43723bae511305e05291b4b8b7ef28",
     "tournament": "Hatsu Basho 2027",
     "shortTournament": "January 2027",
     "day": 0,
@@ -10,7 +10,7 @@ window.SUMO_DATA = {
     "totalDays": 15,
     "dateRange": "10–24 January 2027",
     "venue": "Ryogoku Kokugikan, Tokyo",
-    "lastUpdated": "Banzuke published · official snapshot 2026-12-27 22:21 UTC",
+    "lastUpdated": "Banzuke published · official snapshot 2026-12-31 06:34 UTC",
     "status": "Banzuke published · draft open",
     "active": false,
     "sideTotals": {
@@ -7419,7 +7419,7 @@ window.SUMO_DATA = {
       "wikipedia": null,
       "profile": "https://www.sumo.or.jp/EnSumoDataRikishi/profile/2629/",
       "profileVerified": true,
-      "profileUpdatedAt": "2026-12-23T23:04:15.682Z",
+      "profileUpdatedAt": "2026-12-31T06:33:59.616Z",
       "height": "189.0cm",
       "weight": "177.0kg",
       "technique": "oshi",
@@ -8774,7 +8774,7 @@ window.SUMO_DATA = {
       "wikipedia": null,
       "profile": "https://www.sumo.or.jp/EnSumoDataRikishi/profile/3939/",
       "profileVerified": true,
-      "profileUpdatedAt": "2026-12-23T23:04:15.682Z",
+      "profileUpdatedAt": "2026-12-31T06:33:59.616Z",
       "height": "191.0cm",
       "weight": "158.0kg",
       "technique": "tsuppari, migi-yotsu, yori, uwatenage",
@@ -9045,7 +9045,7 @@ window.SUMO_DATA = {
       "wikipedia": null,
       "profile": "https://www.sumo.or.jp/EnSumoDataRikishi/profile/3983/",
       "profileVerified": true,
-      "profileUpdatedAt": "2026-12-23T23:04:15.682Z",
+      "profileUpdatedAt": "2026-12-31T06:33:59.616Z",
       "height": "181.0cm",
       "weight": "159.0kg",
       "technique": "tsuki, oshi",
@@ -9858,7 +9858,7 @@ window.SUMO_DATA = {
       "wikipedia": null,
       "profile": "https://www.sumo.or.jp/EnSumoDataRikishi/profile/4232/",
       "profileVerified": true,
-      "profileUpdatedAt": "2026-12-23T23:04:15.682Z",
+      "profileUpdatedAt": "2026-12-31T06:33:59.616Z",
       "height": "183.0cm",
       "weight": "167.0kg",
       "technique": "oshi, hidari-yotsu, yori",
@@ -10671,7 +10671,7 @@ window.SUMO_DATA = {
       "wikipedia": null,
       "profile": "https://www.sumo.or.jp/EnSumoDataRikishi/profile/4267/",
       "profileVerified": true,
-      "profileUpdatedAt": "2026-12-23T23:04:15.682Z",
+      "profileUpdatedAt": "2026-12-31T06:33:59.616Z",
       "height": "172.0cm",
       "weight": "126.0kg",
       "technique": "oshi",
@@ -11481,8 +11481,8 @@ window.SUMO_DATA = {
     "injuries": [],
     "source": "https://www.sumo.or.jp/EnHonbashoMain/torikumi/1/1/",
     "days": [],
-    "generatedAt": "2026-12-27T22:21:50.945Z",
-    "dataSignature": "7aab25a9c93d24704b694fd3b443727cc60f9e16ba10fed6ac09d2d3e1d2a3d7"
+    "generatedAt": "2026-12-31T06:34:00.057Z",
+    "dataSignature": "8a26d7b37860697ce64cf98c8480aad4ae43723bae511305e05291b4b8b7ef28"
   },
   "history": [],
   "banzuke": {
